@@ -8,3 +8,5 @@ airflow_home/
 ~$*
 # personal defense notes (not for the public repo)
 docs/defense_notes_ru.md
+# the report is submitted separately, not part of the public repo
+report/

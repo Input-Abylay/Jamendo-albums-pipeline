@@ -77,7 +77,7 @@ Full description of every column (raw, cleaned, database): **[docs/data_dictiona
 │   ├── airflow_env.sh        # environment variables for Airflow (AIRFLOW_HOME, dags folder, ...)
 │   ├── export_airflow_logs.py# copies the task logs of a run to results/airflow_logs/
 │   └── make_figures.py       # charts for the report, read from data/output.db
-├── figures/                  # charts used in the report
+├── figures/                  # charts + Airflow UI screenshots of the successful runs
 ├── data/
 │   ├── raw_albums.json       # raw scraper output (also as raw_albums.csv)
 │   ├── cleaned_albums.csv    # cleaned dataset
@@ -86,11 +86,9 @@ Full description of every column (raw, cleaned, database): **[docs/data_dictiona
 │   ├── airflow_logs/         # task logs of the successful Airflow run (proof)
 │   ├── airflow_run_states.txt# run / task states printed by the Airflow CLI
 │   └── pipeline_summary.json # counts of every stage (written when you run main.py)
-├── report/                   # project report: Word (.docx), PDF and the HTML source of the PDF
 └── docs/
     ├── data_dictionary.md    # every field of every dataset: type, meaning, cleaning rule, range
-    ├── defense_notes_ru.md
-    └── bandcamp_captcha.png
+    └── bandcamp_captcha.png  # the CAPTCHA that made us switch from Bandcamp
 ```
 
 ## 3. Installation
