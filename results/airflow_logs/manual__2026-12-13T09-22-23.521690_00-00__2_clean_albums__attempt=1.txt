@@ -1,0 +1,25 @@
+2026-12-13T09:33:41 | info    | task | ::group::Pre Execute
+2026-12-13T09:33:41 | info    | airflow.dag_processing.bundles.manager.DagBundlesManager | DAG bundles loaded: dags-folder
+2026-12-13T09:33:41 | info    | airflow.dag_processing.dagbag.BundleDagBag | Filling up the DagBag from /Users/abylajalmashanov/Final/airflow_dag.py
+2026-12-13T09:33:41 | info    | task | Worker startup parse complete
+2026-12-13T09:33:41 | info    | task | ::endgroup::
+2026-12-13T09:33:41 | info    | jamendo_pipeline | STEP 2/3 CLEANING started, input from scrape task: {'raw_records': 600, 'unique_albums': 564, 'lists': 10}
+2026-12-13T09:33:42 | info    | src.cleaner | raw records:                    600
+2026-12-13T09:33:42 | info    | src.cleaner | text normalized in columns:     title, artist, detail_title, detail_artist, description, genre, tags
+2026-12-13T09:33:42 | info    | src.cleaner | values changed by normalization: {'title': 23, 'detail_title': 23, 'detail_artist': 600, 'description': 323}
+2026-12-13T09:33:42 | info    | src.cleaner | filled from album page:         {'title': 0, 'artist': 0, 'release_date': 0}
+2026-12-13T09:33:42 | info    | src.cleaner | dropped (no id/title/artist):   0
+2026-12-13T09:33:42 | info    | src.cleaner | records without album details:  0 (statistics kept as NULL)
+2026-12-13T09:33:42 | info    | src.cleaner | track_count 0 -> NULL:          0
+2026-12-13T09:33:42 | info    | src.cleaner | exact duplicate rows removed:   0
+2026-12-13T09:33:42 | info    | src.cleaner | same album in several lists:    36 merged
+2026-12-13T09:33:42 | info    | src.cleaner | negative counts -> NULL:        0
+2026-12-13T09:33:42 | info    | src.cleaner | future release dates -> NULL:   0
+2026-12-13T09:33:42 | info    | src.cleaner | missing values left (NULL):     {'favourites_per_1k_listens': 1, 'description': 214}
+2026-12-13T09:33:42 | info    | src.cleaner | clean records:                  564
+2026-12-13T09:33:42 | info    | src.cleaner | cleaned data saved to cleaned_albums.csv
+2026-12-13T09:33:42 | info    | jamendo_pipeline | STEP 2/3 CLEANING finished: {'raw_records': 600, 'exact_duplicate_rows': 0, 'duplicate_album_ids': 36, 'dropped_missing_critical': 0, 'records_without_details': 0, 'clean_records': 564}
+2026-12-13T09:33:42 | info    | airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator | Done. Returned value was: {'raw_records': 600, 'exact_duplicate_rows': 0, 'duplicate_album_ids': 36, 'dropped_missing_critical': 0, 'records_without_details': 0, 'clean_records': 564}
+2026-12-13T09:33:42 | info    | task | ::group::Post Execute
+2026-12-13T09:33:42 | info    | task | Pushing xcom
+2026-12-13T09:33:42 | info    | task | ::endgroup::

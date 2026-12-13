@@ -1,0 +1,10 @@
+# Airflow only needs airflow_dag.py from the project root - skip everything else
+\.venv/
+src/
+data/
+results/
+report/
+scripts/
+sql/
+airflow_home/
+main\.py

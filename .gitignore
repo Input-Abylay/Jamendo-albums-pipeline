@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Airflow metadata DB and config are machine specific (logs of the proof run are copied to results/)
+airflow_home/
+# Word lock files
+~$*
+# personal defense notes (not for the public repo)
+docs/defense_notes_ru.md

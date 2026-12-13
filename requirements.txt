@@ -1,0 +1,8 @@
+# Scraping + processing (versions we developed and tested with, Python 3.11)
+playwright==1.66.0          # after install run:  playwright install chromium
+pandas==3.1.2
+numpy==2.4.6
+matplotlib==3.11.2       # only for scripts/make_figures.py (report charts)
+
+# Orchestration - install Airflow WITH its official constraints file, see README step 2:
+#   pip install "apache-airflow==3.4.1" --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-3.4.1/constraints-3.11.txt"

@@ -1,0 +1,25 @@
+2026-12-13T09:20:32 | info    | task | ::group::Pre Execute
+2026-12-13T09:20:33 | info    | airflow.dag_processing.bundles.manager.DagBundlesManager | DAG bundles loaded: dags-folder
+2026-12-13T09:20:33 | info    | airflow.dag_processing.dagbag.BundleDagBag | Filling up the DagBag from /Users/abylajalmashanov/Final/airflow_dag.py
+2026-12-13T09:20:33 | info    | task | Worker startup parse complete
+2026-12-13T09:20:33 | info    | task | ::endgroup::
+2026-12-13T09:20:33 | info    | jamendo_pipeline | STEP 3/3 LOADING started, input from clean task: {'raw_records': 600, 'exact_duplicate_rows': 0, 'duplicate_album_ids': 36, 'dropped_missing_critical': 0, 'records_without_details': 0, 'clean_records': 564}
+2026-12-13T09:20:33 | info    | src.loader | load into output.db: 564 records -> 1 inserted, 563 updated, table now has 565 rows
+2026-12-13T09:20:33 | info    | src.loader | check total_rows                     565
+2026-12-13T09:20:33 | info    | src.loader | check duplicate_album_ids            0
+2026-12-13T09:20:33 | info    | src.loader | check rows_without_title_or_artist   0
+2026-12-13T09:20:33 | info    | src.loader | check rows_with_details              565
+2026-12-13T09:20:33 | info    | src.loader | check pipeline_runs_logged           2
+2026-12-13T09:20:33 | info    | src.loader | check clean_ids_missing_in_db        0
+2026-12-13T09:20:33 | info    | src.loader | albums per genre (genre, count, avg listens): [('electronic', 120, 3932.0), ('rock', 120, 824.0), ('jazz', 117, 1638.0), ('hiphop', 116, 2415.0), ('pop', 92, 4445.0)]
+2026-12-13T09:20:33 | info    | src.loader | top album: (620961, 'Here We Go', 'James Barbadoro', 'electronic', '2025-12-18', 99178)
+2026-12-13T09:20:33 | info    | src.loader | top album: (621958, 'Mirrors', 'Gio 22/6', 'hiphop', '2026-01-11', 81989)
+2026-12-13T09:20:33 | info    | src.loader | top album: (624716, 'Rooftop Romance', 'Autech', 'electronic', '2026-01-21', 78293)
+2026-12-13T09:20:33 | info    | src.loader | top album: (623769, 'Vlog Journey', 'Sweet Orange Music', 'pop', '2026-01-14', 75380)
+2026-12-13T09:20:33 | info    | src.loader | top album: (623773, 'Lets Play a Game', 'Sweet Orange Music', 'pop', '2026-01-14', 70834)
+2026-12-13T09:20:33 | info    | jamendo_pipeline | STEP 3/3 LOADING finished: {'clean_records': 564, 'rows_before': 564, 'inserted_rows': 1, 'updated_rows': 563, 'rows_after': 565, 'total_rows': 565, 'duplicate_album_ids': 0, 'rows_without_title_or_artist': 0, 'rows_with_details': 565, 'pipeline_runs_logged': 2, 'clean_ids_missing_in_db': 0}
+2026-12-13T09:20:33 | info    | jamendo_pipeline | PIPELINE OK: 600 raw -> 564 clean -> 1 inserted / 563 updated -> 565 rows in albums
+2026-12-13T09:20:33 | info    | airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator | Done. Returned value was: {'clean_records': 564, 'rows_before': 564, 'inserted_rows': 1, 'updated_rows': 563, 'rows_after': 565, 'total_rows': 565, 'duplicate_album_ids': 0, 'rows_without_title_or_artist': 0, 'rows_with_details': 565, 'pipeline_runs_logged': 2, 'clean_ids_missing_in_db': 0}
+2026-12-13T09:20:33 | info    | task | ::group::Post Execute
+2026-12-13T09:20:33 | info    | task | Pushing xcom
+2026-12-13T09:20:33 | info    | task | ::endgroup::

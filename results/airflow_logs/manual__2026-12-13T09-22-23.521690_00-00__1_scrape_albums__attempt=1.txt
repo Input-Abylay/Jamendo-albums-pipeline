@@ -1,0 +1,78 @@
+2026-12-13T09:22:25 | info    | task | ::group::Pre Execute
+2026-12-13T09:22:25 | info    | airflow.dag_processing.bundles.manager.DagBundlesManager | DAG bundles loaded: dags-folder
+2026-12-13T09:22:25 | info    | airflow.dag_processing.dagbag.BundleDagBag | Filling up the DagBag from /Users/abylajalmashanov/Final/airflow_dag.py
+2026-12-13T09:22:25 | info    | task | Worker startup parse complete
+2026-12-13T09:22:25 | info    | task | ::endgroup::
+2026-12-13T09:22:25 | info    | jamendo_pipeline | STEP 1/3 SCRAPING started (run_id=manual__2026-12-13T09:22:23.521690+00:00)
+2026-12-13T09:22:26 | info    | src.scraper | list genre='rock' sort='bestOf': opening https://www.jamendo.com/community/rock/albums
+2026-12-13T09:22:31 | info    | src.scraper | sort order already 'bestOf'
+2026-12-13T09:22:37 | info    | src.scraper |    4 scrolls -> 60 cards loaded (stopped: limit reached)
+2026-12-13T09:22:37 | info    | src.scraper | list genre='rock' sort='bestOf': 60 albums collected
+2026-12-13T09:22:37 | info    | src.scraper | list genre='rock' sort='latest': opening https://www.jamendo.com/community/rock/albums
+2026-12-13T09:22:42 | info    | src.scraper | sort order switched from 'bestOf' to 'latest' (url: https://www.jamendo.com/community/rock/albums?filter=latest)
+2026-12-13T09:22:48 | info    | src.scraper |    4 scrolls -> 60 cards loaded (stopped: limit reached)
+2026-12-13T09:22:48 | info    | src.scraper | list genre='rock' sort='latest': 60 albums collected
+2026-12-13T09:22:48 | info    | src.scraper | list genre='electronic' sort='bestOf': opening https://www.jamendo.com/community/electronic/albums
+2026-12-13T09:22:52 | info    | src.scraper | sort order already 'bestOf'
+2026-12-13T09:22:58 | info    | src.scraper |    4 scrolls -> 60 cards loaded (stopped: limit reached)
+2026-12-13T09:22:58 | info    | src.scraper | list genre='electronic' sort='bestOf': 60 albums collected
+2026-12-13T09:22:58 | info    | src.scraper | list genre='electronic' sort='latest': opening https://www.jamendo.com/community/electronic/albums
+2026-12-13T09:23:03 | info    | src.scraper | sort order switched from 'bestOf' to 'latest' (url: https://www.jamendo.com/community/electronic/albums?filter=latest)
+2026-12-13T09:23:37 | info    | src.scraper |    19 scrolls -> 60 cards loaded (stopped: limit reached)
+2026-12-13T09:23:37 | info    | src.scraper | list genre='electronic' sort='latest': 60 albums collected
+2026-12-13T09:23:37 | info    | src.scraper | list genre='jazz' sort='bestOf': opening https://www.jamendo.com/community/jazz/albums
+2026-12-13T09:23:40 | info    | src.scraper | sort order already 'bestOf'
+2026-12-13T09:23:47 | info    | src.scraper |    4 scrolls -> 60 cards loaded (stopped: limit reached)
+2026-12-13T09:23:47 | info    | src.scraper | list genre='jazz' sort='bestOf': 60 albums collected
+2026-12-13T09:23:47 | info    | src.scraper | list genre='jazz' sort='latest': opening https://www.jamendo.com/community/jazz/albums
+2026-12-13T09:23:51 | info    | src.scraper | sort order switched from 'bestOf' to 'latest' (url: https://www.jamendo.com/community/jazz/albums?filter=latest)
+2026-12-13T09:23:59 | info    | src.scraper |    5 scrolls -> 65 cards loaded (stopped: limit reached)
+2026-12-13T09:23:59 | info    | src.scraper | list genre='jazz' sort='latest': 60 albums collected
+2026-12-13T09:23:59 | info    | src.scraper | list genre='hiphop' sort='bestOf': opening https://www.jamendo.com/community/hiphop/albums
+2026-12-13T09:24:02 | info    | src.scraper | sort order already 'bestOf'
+2026-12-13T09:24:12 | info    | src.scraper |    6 scrolls -> 66 cards loaded (stopped: limit reached)
+2026-12-13T09:24:12 | info    | src.scraper | list genre='hiphop' sort='bestOf': 60 albums collected
+2026-12-13T09:24:12 | info    | src.scraper | list genre='hiphop' sort='latest': opening https://www.jamendo.com/community/hiphop/albums
+2026-12-13T09:24:17 | info    | src.scraper | sort order switched from 'bestOf' to 'latest' (url: https://www.jamendo.com/community/hiphop/albums?filter=latest)
+2026-12-13T09:24:43 | info    | src.scraper |    15 scrolls -> 61 cards loaded (stopped: limit reached)
+2026-12-13T09:24:43 | info    | src.scraper | list genre='hiphop' sort='latest': 60 albums collected
+2026-12-13T09:24:43 | info    | src.scraper | list genre='pop' sort='bestOf': opening https://www.jamendo.com/community/pop/albums
+2026-12-13T09:24:47 | info    | src.scraper | sort order already 'bestOf'
+2026-12-13T09:24:53 | info    | src.scraper |    4 scrolls -> 60 cards loaded (stopped: limit reached)
+2026-12-13T09:24:53 | info    | src.scraper | list genre='pop' sort='bestOf': 60 albums collected
+2026-12-13T09:24:53 | info    | src.scraper | list genre='pop' sort='latest': opening https://www.jamendo.com/community/pop/albums
+2026-12-13T09:24:57 | info    | src.scraper | sort order switched from 'bestOf' to 'latest' (url: https://www.jamendo.com/community/pop/albums?filter=latest)
+2026-12-13T09:25:09 | info    | src.scraper |    7 scrolls -> 66 cards loaded (stopped: limit reached)
+2026-12-13T09:25:09 | info    | src.scraper | list genre='pop' sort='latest': 60 albums collected
+2026-12-13T09:25:09 | info    | src.scraper | listing pages done: 600 cards in total
+2026-12-13T09:25:09 | info    | src.scraper | opening 564 unique album pages for details
+2026-12-13T09:25:35 | info    | src.scraper |    album pages: 25/564
+2026-12-13T09:25:57 | info    | src.scraper |    album pages: 50/564
+2026-12-13T09:26:20 | info    | src.scraper |    album pages: 75/564
+2026-12-13T09:26:43 | info    | src.scraper |    album pages: 100/564
+2026-12-13T09:27:08 | info    | src.scraper |    album pages: 125/564
+2026-12-13T09:27:31 | info    | src.scraper |    album pages: 150/564
+2026-12-13T09:27:54 | info    | src.scraper |    album pages: 175/564
+2026-12-13T09:28:16 | info    | src.scraper |    album pages: 200/564
+2026-12-13T09:28:37 | info    | src.scraper |    album pages: 225/564
+2026-12-13T09:29:00 | info    | src.scraper |    album pages: 250/564
+2026-12-13T09:29:23 | info    | src.scraper |    album pages: 275/564
+2026-12-13T09:29:44 | info    | src.scraper |    album pages: 300/564
+2026-12-13T09:30:08 | info    | src.scraper |    album pages: 325/564
+2026-12-13T09:30:30 | info    | src.scraper |    album pages: 350/564
+2026-12-13T09:30:52 | info    | src.scraper |    album pages: 375/564
+2026-12-13T09:31:14 | info    | src.scraper |    album pages: 400/564
+2026-12-13T09:31:37 | info    | src.scraper |    album pages: 425/564
+2026-12-13T09:31:59 | info    | src.scraper |    album pages: 450/564
+2026-12-13T09:32:21 | info    | src.scraper |    album pages: 475/564
+2026-12-13T09:32:43 | info    | src.scraper |    album pages: 500/564
+2026-12-13T09:33:05 | info    | src.scraper |    album pages: 525/564
+2026-12-13T09:33:28 | info    | src.scraper |    album pages: 550/564
+2026-12-13T09:33:40 | info    | src.scraper |    album pages: 564/564
+2026-12-13T09:33:40 | info    | src.scraper | scraping finished in 675 s: 600 raw records, 564 unique albums, 0 album pages failed
+2026-12-13T09:33:40 | info    | src.scraper | raw data saved to raw_albums.json and raw_albums.csv
+2026-12-13T09:33:40 | info    | jamendo_pipeline | STEP 1/3 SCRAPING finished: {'raw_records': 600, 'unique_albums': 564, 'lists': 10}
+2026-12-13T09:33:40 | info    | airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator | Done. Returned value was: {'raw_records': 600, 'unique_albums': 564, 'lists': 10}
+2026-12-13T09:33:40 | info    | task | ::group::Post Execute
+2026-12-13T09:33:40 | info    | task | Pushing xcom
+2026-12-13T09:33:40 | info    | task | ::endgroup::
