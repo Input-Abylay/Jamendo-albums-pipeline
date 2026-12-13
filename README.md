@@ -1,7 +1,7 @@
 # Final Project – Jamendo Albums: from website to database
 
 **Course:** Data Collection & Preparation
-**Team:** Abylay Almaskhanov, Alibiy Armiyanov
+**Team:** Abylay Almaskhanov ([@Input-Abylay](https://github.com/Input-Abylay)), Alibiy Armiyanov ([@miluca31](https://github.com/miluca31))
 **Website:** [Jamendo Music](https://www.jamendo.com) – community album lists, e.g. <https://www.jamendo.com/community/rock/albums>
 
 A complete mini data pipeline that **scrapes** album data from a JavaScript-rendered website with
@@ -243,3 +243,12 @@ the *Best Of* lists are re-ranked. In the Airflow UI all three tasks are green (
 | DAG not visible in the UI | `airflow dags list-import-errors`; check that `AIRFLOW__CORE__DAGS_FOLDER` points to the project folder |
 | `only N clean records, at least 200 are required` | the website was slow / changed – look at the scrape task log, increase `ALBUMS_PER_LIST` |
 | task crashes on macOS right after start | `OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES` must be set (done in `scripts/airflow_env.sh`) |
+
+## 10. Authors
+
+| Author | GitHub | Main responsibility |
+|---|---|---|
+| Abylay Almaskhanov | [@Input-Abylay](https://github.com/Input-Abylay) | website analysis, Playwright scraper (`src/scraper.py`), Airflow DAG and setup |
+| Alibiy Armiyanov | [@miluca31](https://github.com/miluca31) | cleaning (`src/cleaner.py`), SQLite schema and loader (`sql/`, `src/loader.py`), data dictionary, figures |
+
+Both authors designed the pipeline together, tested it and wrote the documentation.
